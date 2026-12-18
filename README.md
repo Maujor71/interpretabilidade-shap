@@ -1,5 +1,7 @@
 # O que SHAP explica — e o que ele não prova
 
+[![CI](https://github.com/Maujor71/interpretabilidade-shap/actions/workflows/ci.yml/badge.svg)](https://github.com/Maujor71/interpretabilidade-shap/actions/workflows/ci.yml)
+
 **Estudo metodológico com dado simulado e rotulado como simulado.** O processo gerador é conhecido: churn depende de engajamento latente, chamados de suporte, preço e tempo de casa. `cliques_email` é apenas proxy do engajamento — **não causa churn**. A pergunta do trabalho: SHAP percebe isso?
 
 ![Importância global e caso local](reports/figura_resumo.png)
