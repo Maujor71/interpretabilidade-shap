@@ -3,4 +3,4 @@ numpy>=1.26
 matplotlib>=3.8
 scipy>=1.11
 scikit-learn>=1.4
-shap>=0.44
+shap>=0.54.1
