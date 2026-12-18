@@ -1,0 +1,79 @@
+{
+  "simulado": true,
+  "metricas": {
+    "n_treino": 2800,
+    "n_teste": 1200,
+    "prevalencia_teste": 0.345,
+    "auc": 0.7213494609777384,
+    "pr_auc": 0.605816017313578,
+    "brier": 0.19178693016962953,
+    "brier_baseline": 0.225975
+  },
+  "importancia_global": [
+    {
+      "variavel": "chamados_suporte",
+      "shap_medio_abs": 0.43204367842001395
+    },
+    {
+      "variavel": "tempo_casa_meses",
+      "shap_medio_abs": 0.42057670001840997
+    },
+    {
+      "variavel": "preco_mensal",
+      "shap_medio_abs": 0.23563528352564742
+    },
+    {
+      "variavel": "cliques_email",
+      "shap_medio_abs": 0.22396459747795078
+    },
+    {
+      "variavel": "uso_semanal",
+      "shap_medio_abs": 0.14106342220645335
+    },
+    {
+      "variavel": "ruido_aleatorio",
+      "shap_medio_abs": 0.11182457064263263
+    }
+  ],
+  "caso_local": {
+    "probabilidade_prevista": 0.9289122997503598,
+    "churn_observado": 1,
+    "contribuicoes": [
+      {
+        "variavel": "chamados_suporte",
+        "valor": 5.0,
+        "shap": 1.9746802121761908
+      },
+      {
+        "variavel": "preco_mensal",
+        "valor": 140.237790779755,
+        "shap": 0.9385579076032207
+      },
+      {
+        "variavel": "tempo_casa_meses",
+        "valor": 16.0,
+        "shap": 0.4132565506507907
+      },
+      {
+        "variavel": "ruido_aleatorio",
+        "valor": -0.04313721298796677,
+        "shap": 0.10322048597279881
+      },
+      {
+        "variavel": "uso_semanal",
+        "valor": 5.65574936524508,
+        "shap": -0.05973978855415566
+      },
+      {
+        "variavel": "cliques_email",
+        "valor": 3.6767499153470786,
+        "shap": -0.042211598166473234
+      }
+    ]
+  },
+  "intervencao_proxy": {
+    "prob_media_original": 0.3464837716991068,
+    "prob_media_cliques_zerados": 0.4130897028689477,
+    "leitura": "a previsão muda porque o modelo usa o proxy; o churn verdadeiro não mudaria, pois cliques não causam churn no DGP"
+  }
+}
